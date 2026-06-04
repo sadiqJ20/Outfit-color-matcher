@@ -4,4 +4,4 @@ A smart, ML-powered tool that detects the dominant color of a user's top (typed 
 
 Features: Detect dominant color from an uploaded image Accept color names as input Recommend matching outfit colors Provide direct online shopping links Clean and responsive UI for both web and Android versions
 
-Tech Stack: Python, Flask HTML, CSS, JavaScript OpenCV, sklearn Kotlin (Android app)
+Tech Stack: Python, Flask HTML, CSS, JavaScript OpenCV
